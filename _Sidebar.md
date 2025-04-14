@@ -1,0 +1,33 @@
+# 📚 Wiki 메뉴
+
+## 🏠 개요
+- [[Home|Home]]
+- [[프로젝트 소개|Project-Introduction]]
+- [[기술 스택|Tech-Stack]]
+
+## 📦 기능 명세
+- [[기능 A|Feature-A]]
+- [[기능 B|Feature-B]]
+- [[API 명세서|API-Docs]]
+
+## 🛠️ 개발 
+- [[프로젝트 구조|Project-Structure]]
+- [[디렉토리 구조|Directory-Structure]]
+- [[CI/CD|CI-CD]]
+
+## 💦 트러블 슈팅
+
+### Feat
+- [[IsTouchScreen|is-touch-screen]]
+
+### Setting
+- [[Husky in monorepo|husky-monorepo]]
+- [[cross-env|cross-env]]
+- [[generate js file during build Issue|noEmit]]
+- [[tsconfig in monorepo|tsconfig-monorepo]]
+- [[Internal Packages in Turborepo|internal-packages]]
+
+
+
+## 📈 기타 문서
+
