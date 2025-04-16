@@ -17,7 +17,10 @@
 
 ## 💦 트러블 슈팅
 
-### Feat
+### 💻 WEB
+
+####  Feat
+- [[Resizable Split View|resizable]]
 - [[IsTouchScreen|is-touch-screen]]
 
 ### Setting
