@@ -14,30 +14,48 @@
 
 ## 💡 해결 방법: Split View
 
+### Split View 
+
 Split View란 화면을 오른쪽, 왼쪽으로 분할하는 UI 디자인 방식이다.
 
 [애플의 휴먼 인터페이스 가이드](https://developer.apple.com/kr/design/human-interface-guidelines/split-views)는 계층적 정보를 표현할 때 Split View를 추천한다.
 
 > You use a split view to support navigation through a hierarchy of information.
 
-프라이머리 패널(왼쪽): 요약된 정보를 표시
-세컨더리 패널(오른쪽): 자세한 정보를 표시
+프라이머리 뷰(왼쪽): 요약된 정보를 표시
+세컨더리 뷰(오른쪽): 자세한 정보를 표시
 
-대표적인 예: 구글 이미지 검색
+### 예시
+
+#### 1. 구글 이미지 검색
+
+프라이머리 뷰: 이미지 검색 결과 목록
+세컨더리 뷰: 클릭한 이미지의 확대보기 및 상세 정보
 
 <img width="482" alt="split-view-google" src="https://github.com/user-attachments/assets/900cf48e-9205-4ccf-a213-76aed9ccd6f9" />
 
-문장과 그 문장에 남겨진 메모는 계층적 정보로 Split View 활용이 적절하다.
+#### 2. Cursor Ai
 
-Primary View에는 사용자가 읽고 있는 페이지와 문장, Secondary View에는 그 페이지에 남겨진 메모를 표현한다. 
+프라이머리 뷰: 코드
+세컨더리 뷰: 코드에 대해 AI와 나눈 대화
+
+![image](https://github.com/user-attachments/assets/7b7c23a4-30a9-49a4-ada0-cb4681566db8)
+
+### 적용
+
+문장과 그 문장에 남겨진 메모는 계층적 정보로 Split View 사용이 적절하다.
+
+프라이머리 뷰: 책 페이지(문장)
+세컨더리 뷰: 유저들이 남긴 메모
 
 ![image](https://github.com/user-attachments/assets/62bc4089-0dc4-4e9c-823c-c5f8839c2c52)
 
+### 효과 
 Split view는 문맥 전환 감소시키며, 작업 흐름 효율성을 개선한다.
 
-사용자는 메모 기능을 사용하기 위해 책을 이탈하지 않아도 된다.
-
-그러므로 자신이 읽던 책의 문맥을 잃지 않기 때문에 독서 경험이 향상된다.
+사용자는 책과 메모를 한 화면에서 확인한다.
+메모 기능을 위해 책을 이탈하지 않기 때문에 사용자는 책의 문맥을 잃지 않고 독서 할 수 있다.
+매번 모달이나 새 창을 띄우고 닫았던 기존 방식보다 훨씬 향상된 독서 경험을 제공한다. 
 
 ## 요구사항
 
