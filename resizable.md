@@ -172,6 +172,7 @@ function SplitViewPaneGroup({ children, className }: SplitViewGroupProps) {
 
 ### 각 자식 컴포넌트 사이에 `SplitViewSeparator`를 삽입 
 
+[Insert Separator between child components using React.Children and reduce method](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/children-reduce)
 
 `Children.toArray(children)`은 자식 컴포넌트를 배열로 반환한다.
 `reduce`는 배열의 요소들을 누적하여 하나의 값으로 줄인다.
@@ -384,4 +385,4 @@ function SplitViewSeparator({
 
 - 이벤트 간섭: 드래그 중에 마우스 이벤트가 다른 UI 요소에서 의도하지 않은 작업을 유발할 수 있다
 - 드래그 작업 중단: 상호작용 가능한 요소 위로 드래그하면 크기 조정 작업의 연속성이 깨질 수 있다
-- 텍스트 선택 문제: 텍스트 위로 마우스를 이동하면 크기 조정 대신 텍스트 선택 동작이 트리거된다.
+- 텍스트 선택 문제: 텍스트 위로 마우스를 이동하면 크기 조정 대신 텍스트 선택 동작이 트리거 된다.
