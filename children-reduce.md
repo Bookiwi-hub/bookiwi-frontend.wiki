@@ -2,12 +2,15 @@
 
 ## ⚠️문제
 "어떤 문제가 있었나요"
+
+[Resizable Split View](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/resizable) 구현 중 각 Pane들 사이에 구분선을 추가해야 하는 상황.
+
 ```tsx
 <SplitViewPaneGroup>
   <SplitViewPane>
     <Pane1 />
   </SplitViewPane>
-  {/* 여기에 구분선을 들어가야 한다 */}
+  {/* 여기에 구분선을 자동으로 넣어주고 싶다 */}
   {/* 구분선은 구분선 위아래 컴포넌트 정보를 가지고 있어야 한다. */}
   <SplitViewPane>
     <Pane2 />
@@ -19,7 +22,7 @@
   </SplitViewPane>
 </SplitViewPaneGroup>;
 ```
-
+ 
 1. `SplitViewPaneGroup` 안에 있는 Pane들 사이에 있어야 한다.
 2. 구분선은 위아래 컴포넌트 정보를 가지고 있어야 한다.
 
