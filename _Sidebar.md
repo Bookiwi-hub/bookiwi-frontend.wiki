@@ -23,6 +23,9 @@
 - [[Resizable Split View|resizable]]
 - [[IsTouchScreen|is-touch-screen]]
 
+#### Technique
+- [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
+
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
 - [[cross-env|cross-env]]
