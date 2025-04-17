@@ -6,9 +6,9 @@
 
 “어떤 문제가 있었나요”
 
-기존 어플들은 책에 메모를 남기거나 확인 할 때 모달이나 사이드 창을 띄운다.
+다른 유저들과 함께 소통하면서 책을 읽는 북키위 특성 상 **메모 기능을 자주 이용**하게 된다. 
 
-다른 유저들과 함께 소통하면서 책을 읽는 북키위 특성 상 메모 기능을 자주 이용하게 된다. 
+기존 어플들은 메모 기능을 위해 모달이나 사이드 창을 띄운다.
 
 기존의 방식은 사용자가 매번 창을 띄웠다가 닫아야 하기 때문에 불편하다.
 
@@ -68,16 +68,21 @@ https://github.com/user-attachments/assets/e4bbbc17-6e77-4181-a5f7-0a72895d6659
  
 ## 구현 아이디어
 
-- context를 사용하여 context 하위의 view들을 등록해 사이즈를 조절한다.
+1. React Context를 사용하여 Split View를 적용할 View를 Context 하위 요소로 배치한다.
+2. View의 목록과 각 View의 사이즈를 Map 객체에 저장하고 Context에 전달한다.
+2. View 사이에 구분선을 두고, 구분선에 드래그 이벤트가 발생할 때마다 각 view의 사이즈를 조정한다.
+
+![image](https://github.com/user-attachments/assets/e18ce066-12f6-4c30-8de4-a38105a16524)
+
 
 ```tsx
 <SplitViewProvider> //context provider
-    <SplitViewGroup> // split view group
+    <SplitViewGroup> // 등록할 view group
         <SplitViewItem> // 등록할 view들
-            <Reader/> // 책이 렌더링이 되는 곳
+            <View1/> // 책이 렌더링이 되는 곳
         </SplitViewItem>
         <SplitViewItem>
-            <Annotation/> // 메모와 관련된 정보를 보여주는 곳
+            <View2/> // 메모와 관련된 정보를 보여주는 곳
         </SplitViewItem>
     </SplitViewGroup>
 </SplitViewContextProvider>
