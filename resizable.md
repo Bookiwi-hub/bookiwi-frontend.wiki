@@ -2,6 +2,10 @@
 
 작성자: 채종민
 
+## ✨결과
+
+<img src="https://github.com/user-attachments/assets/5d8c6e73-b6ea-48d1-922f-48255027aa24" alt="21-42-07" width="800"/>
+
 ## ⚠️문제
 
 "어떤 문제가 있었나요"
