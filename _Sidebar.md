@@ -25,7 +25,7 @@
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
-- [[Get Device Type|device-type]]
+- [[Get Device Type|userAgent]]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
