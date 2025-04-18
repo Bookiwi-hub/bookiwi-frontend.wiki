@@ -25,6 +25,7 @@
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
+- [[Get Device Type]|device-type]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
