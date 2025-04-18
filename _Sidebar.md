@@ -22,10 +22,11 @@
 ####  Feat
 - [[Resizable Split View|resizable]]
 - [[IsTouchScreen|is-touch-screen]]
+- [[UX by Device Type|Device-Type]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
-- [[Get Device Type|userAgent]]
+- [[Get Device Type with UserAgent|userAgent]]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
