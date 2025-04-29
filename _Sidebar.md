@@ -25,7 +25,7 @@
 - [[UX by Device Type|Device-Type]]
 
 #### Deploy
-- [[SPA Not Found Error|SPA-Not-Found]]
+- [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
