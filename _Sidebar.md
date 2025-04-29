@@ -30,6 +30,7 @@
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
 - [[Get Device Type with UserAgent|userAgent]]
+- [[Callback ref for DOM interaction instead of useRef + useEffect|Callback ref for DOM interaction instead of useRef + useEffect]]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
