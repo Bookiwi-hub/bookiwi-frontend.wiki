@@ -48,7 +48,7 @@ ro.observe(element)
 entries는 ResizeObserverEntry 인스턴스의 배열로, .observe() 메소드로 관찰하는 대상들을 의미.
 ResizeObserverEntry는 다음 속성들을 포함한다.
 
-- (legacy): 관찰 대상의 사각형 정보([DOMRectReadOnly](https://developer.mozilla.org/en-US/docs/Web/API/DOMRectReadOnly))  
+- contentRect(legacy): 관찰 대상의 사각형 정보([DOMRectReadOnly](https://developer.mozilla.org/en-US/docs/Web/API/DOMRectReadOnly))  
 - target(legacy): 관찰 대상 요소([Element](https://developer.mozilla.org/en-US/docs/Web/API/Element))  
 - contentBoxSize: 관찰 대상의 content-box(content) 크기  
 - borderBoxSize: 관찰 대상의 border-box(content + padding + border) 크기  
