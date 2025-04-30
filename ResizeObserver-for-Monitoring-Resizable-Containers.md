@@ -122,7 +122,7 @@ function ReaderContents(props: ComponentPropsWithoutRef<"div">) {
       const observer = new ResizeObserver(([e]) => {
         const size = e?.contentRect.width ?? 0;
 
-        if (size !== 0 && prevSize.current !== 0) {
+        if (size !== 0 && prevSize.current !== 0 && size !== prevSize.current) {
           rendition.resize();
         }
 
