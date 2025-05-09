@@ -23,6 +23,7 @@
 - [[Resizable Split View|resizable]]
 - [[IsTouchScreen|is-touch-screen]]
 - [[UX by Device Type|Device-Type]]
+- [[Calculate Reading Percentages|Percentage]]
 
 #### Deploy
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
