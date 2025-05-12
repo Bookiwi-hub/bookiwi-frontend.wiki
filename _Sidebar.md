@@ -25,6 +25,9 @@
 - [[UX by Device Type|Device-Type]]
 - [[Calculate Reading Percentages|Percentage]]
 
+#### Optimizing
+- [[Optimizing a Slider with Throttling and Memoization|throttling slider]]
+
 #### Deploy
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
 
