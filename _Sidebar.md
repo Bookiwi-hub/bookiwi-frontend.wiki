@@ -26,7 +26,7 @@
 - [[Calculate Reading Percentages|Percentage]]
 
 #### Optimizing
-- [[Throttling and Debounce with Memoization|Throttling Debounce Memoization]]
+- [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
 
 #### Deploy
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
