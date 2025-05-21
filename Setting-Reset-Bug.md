@@ -102,9 +102,9 @@ rendition.on("rendered", handleRendered);
 
 ```tsx
   useEffect(() => {
-    const handleRendered = () => {
+    const handleRendered = async () => {
 
-      updateCustomStyle(contents, {
+      await updateCustomStyle(contents, {
         fontSize,
         fontFamily,
         fontWeight,
