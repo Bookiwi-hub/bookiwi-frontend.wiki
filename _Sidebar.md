@@ -28,8 +28,9 @@
 #### Optimizing
 - [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
 
-#### Deploy
+#### Error & Bug
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
+- [[Settings reset Bug when moving to next section|Setting Reset Bug]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
