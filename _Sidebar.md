@@ -31,6 +31,7 @@
 #### Error & Bug
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
 - [[Settings reset Bug when moving to next section|Setting Reset Bug]]
+- [[Fixing Success Screen Appearing After Cancel Using AbortController| Fixing Success Screen Appearing After Cancel Using AbortController]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
