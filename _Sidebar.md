@@ -39,6 +39,7 @@
 - [[Callback ref for DOM interaction instead of useRef & useEffect|Callback ref for DOM interaction instead of useRef & useEffect]]
 - [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
 - [[useEventListener with Function Overloading | useEventListener with Function Overloading]]
+- [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
