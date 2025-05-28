@@ -1,4 +1,4 @@
-# IndexedDB Transaction Error: Database Not Initialized
+# Solving "Database Not Initialized" in IndexedDB with Promises
 
 작성자: 채종민
 
