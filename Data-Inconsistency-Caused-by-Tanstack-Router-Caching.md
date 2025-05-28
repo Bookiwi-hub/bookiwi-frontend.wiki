@@ -1,4 +1,4 @@
-# Data Inconsistency Caused by Caching
+# Data Inconsistency Caused by Tanstack Router Caching
 
 작성자: 채종민
 
