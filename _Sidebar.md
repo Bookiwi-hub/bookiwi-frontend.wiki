@@ -21,9 +21,7 @@
 
 ####  Feat
 - [[Resizable Split View|resizable]]
-- [[IsTouchScreen|is-touch-screen]]
-- [[UX by Device Type|Device-Type]]
-- [[Calculate Reading Percentages|Percentage]]
+- [[IndexedDB with a Singleton Manager Class | IndexedDB Singleton Manager Class]]
 
 #### Optimizing
 - [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
@@ -35,11 +33,12 @@
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
-- [[Get Device Type with UserAgent|userAgent]]
 - [[Callback ref for DOM interaction instead of useRef & useEffect|Callback ref for DOM interaction instead of useRef & useEffect]]
 - [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
 - [[useEventListener with Function Overloading | useEventListener with Function Overloading]]
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
+
+- [[Get Device Type with UserAgent|userAgent]]
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
