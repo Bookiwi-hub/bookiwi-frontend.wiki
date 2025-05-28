@@ -30,7 +30,7 @@
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
 - [[Settings reset Bug when moving to next section | Setting Reset Bug]]
 - [[Fixing Success Screen Appearing After Cancel Using AbortController | Fixing Success Screen Appearing After Cancel Using AbortController]]
-- [[IndexedDB Transaction Error: IndexedDB Not Initialized | IndexedDB Not Initialized]]
+- [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
