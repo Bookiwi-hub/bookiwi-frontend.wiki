@@ -25,6 +25,7 @@
 
 #### Optimizing
 - [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
+- [[Solving Overfetching in IndexedDB by Splitting Stores|Splitting IndexedDB Stores]]
 
 #### Error & Bug
 - [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
