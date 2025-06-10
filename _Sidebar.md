@@ -34,6 +34,7 @@
 - [[Fixing Success Screen Appearing After Cancel Using AbortController | Fixing Success Screen Appearing After Cancel Using AbortController]]
 - [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
 - [[Data Inconsistency Caused by Tanstack Router Caching | Data Inconsistency Caused by Tanstack Router Caching]]
+- [[Fixing React’s Re-render Failures Caused by Unchanging Selection References] | Persistent Selection Object References]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
@@ -41,6 +42,7 @@
 - [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
 - [[useEventListener with Function Overloading | useEventListener with Function Overloading]]
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
+- [[Selection WEB API | Selection WEB API]]
 
 - [[Get Device Type with UserAgent|userAgent]]
 
