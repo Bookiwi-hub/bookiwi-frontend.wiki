@@ -34,7 +34,7 @@
 - [[Fixing Success Screen Appearing After Cancel Using AbortController | Fixing Success Screen Appearing After Cancel Using AbortController]]
 - [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
 - [[Data Inconsistency Caused by Tanstack Router Caching | Data Inconsistency Caused by Tanstack Router Caching]]
-- [[Fixing React’s Re-render Failures Caused by Unchanging Selection References] | Persistent Selection Object References]
+- [[Fixing React’s Re-render Failures Caused by Unchanging Selection References | Persistent Selection Object References]]
 
 #### Technique
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
