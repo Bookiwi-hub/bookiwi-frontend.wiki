@@ -50,7 +50,7 @@
 - [[useEventListener with Function Overloading | useEventListener with Function Overloading]]
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
 - [[Selection WEB API | Selection WEB API]]
-- [[Detecting Selection Direction with document.createRange and Selection API | Detecting Selection Direction]]
+- [[Detecting Selection Direction with Range and Selection | Detecting Selection Direction]]
 
 - [[Get Device Type with UserAgent|userAgent]]
 
