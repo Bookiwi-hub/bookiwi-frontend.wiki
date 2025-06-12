@@ -4,6 +4,8 @@
 
 ## ✨결과
 
+![text select menu](https://github.com/user-attachments/assets/e0529986-51e2-49c1-b7a7-a82682699055)
+
 ## ⚠️문제
 
 책을 읽는 도중 특정 문장에 하이라이트를 치거나 메모를 남길 수 있어야 합니다.
