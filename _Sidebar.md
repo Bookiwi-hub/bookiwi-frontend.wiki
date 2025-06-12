@@ -48,8 +48,8 @@
 - [[Callback ref for DOM interaction instead of useRef & useEffect|Callback ref for DOM interaction instead of useRef & useEffect]]
 - [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
-- [[Selection WEB API | Selection WEB API]]
-- [[Detecting Selection Direction with Range and Selection | Detecting Selection Direction]]
+- [[Selection WEB API for Text Select | Selection WEB API]]
+- [[Detecting Text Select Direction with Range and Selection | Detecting Selection Direction]]
 
 - 
 
