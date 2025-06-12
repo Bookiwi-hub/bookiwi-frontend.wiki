@@ -1,5 +1,7 @@
 # Selection WEB API for Text Select
 
+작성자: 채종민
+
 ## ⚠️문제
 
 "어떤 문제가 있었나요"
