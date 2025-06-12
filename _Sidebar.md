@@ -50,7 +50,7 @@
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
 - [[Selection WEB API for Text Select | Selection WEB API]]
 - [[Detecting Text Select Direction with Range and Selection | Detecting Selection Direction]]
-
+- - [[DOMRect for Element Positioning and Sizing | DOMRect]]
 
 - 
 
@@ -60,7 +60,6 @@
 - [[generate js file during build Issue|noEmit]]
 - [[tsconfig in monorepo|tsconfig-monorepo]]
 - [[Internal Packages in Turborepo|internal-packages]]
-- [[DOMRect for Element Positioning and Sizing] | DOMRect]
 
 - 
 
