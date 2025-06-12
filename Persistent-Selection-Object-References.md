@@ -1,5 +1,7 @@
 ## Fixing React’s Re-render Failures Caused by Unchanging Selection References with Derived atoms
 
+작성자: 채종민
+
 ## ⚠️ 문제
 
 텍스트 선택([Selection](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Selection-WEB-API)) 정보를 Jotai를 이용해 상태로 저장했습니다. 그런데 새로운 텍스트를 선택했을 때 리렌더링이 발생하지 않는 버그가 발생했습니다.
