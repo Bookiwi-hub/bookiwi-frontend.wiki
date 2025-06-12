@@ -1,4 +1,4 @@
-# Detecting Selection Direction with Range and Selection
+# Detecting Text Select Direction with Range and Selection
 
 작성자: 채종민
 
