@@ -1,5 +1,7 @@
 # Detecting Selection Direction with Range and Selection
 
+작성자: 채종민
+
 ## ⚠️ 문제
 
 텍스트를 드래그해서 메뉴를 띄울 때, 드래그 방향에 따라서 메뉴 위치가 바뀌어야 합니다.
