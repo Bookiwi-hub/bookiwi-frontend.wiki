@@ -1,4 +1,4 @@
-# Floating Text Selection Menu by DOM Range and Bounding ClientRects
+# Floating Text Selection Menu by DOM Range and DOMRect
 
 작성자: 채종민
 
