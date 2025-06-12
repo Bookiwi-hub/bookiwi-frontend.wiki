@@ -47,12 +47,11 @@
 - [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
 - [[Callback ref for DOM interaction instead of useRef & useEffect|Callback ref for DOM interaction instead of useRef & useEffect]]
 - [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
-- [[useEventListener with Function Overloading | useEventListener with Function Overloading]]
 - [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
 - [[Selection WEB API | Selection WEB API]]
 - [[Detecting Selection Direction with Range and Selection | Detecting Selection Direction]]
 
-- [[Get Device Type with UserAgent|userAgent]]
+- 
 
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
