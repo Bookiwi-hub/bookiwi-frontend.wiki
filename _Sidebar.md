@@ -22,6 +22,7 @@
 ####  Feat
 - [[Resizable Split View|resizable]]
 - [[IndexedDB with a Singleton Manager Class | IndexedDB Singleton Manager Class]]
+- [[Floating Text Selection Menu by DOM Range and Bounding ClientRects] | Text Selection Menu]
 
 #### Optimizing
 - [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
