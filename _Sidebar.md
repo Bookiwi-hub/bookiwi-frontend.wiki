@@ -22,7 +22,7 @@
 ####  Feat
 - [[Resizable Split View|resizable]]
 - [[IndexedDB with a Singleton Manager Class | IndexedDB Singleton Manager Class]]
-- [[Floating Text Selection Menu by DOM Range and Bounding ClientRects] | Text Selection Menu]]
+- [[Floating Text Selection Menu by DOM Range and DOMRect] | Text Selection Menu]]
 
 - 
 
