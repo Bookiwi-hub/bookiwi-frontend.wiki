@@ -1,6 +1,6 @@
 
 
-##💻 WEB
+## 💻 WEB
 
 - [[💦 트러블 슈팅 |Web-Trouble-Shootings]]
 
