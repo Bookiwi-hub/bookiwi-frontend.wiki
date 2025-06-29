@@ -1,6 +1,5 @@
 ### Feat
-
-- [[이미지 어쩌구 | image native]]
+[Native Image 사용기](native-images)
 
 ### Optimizing
 
