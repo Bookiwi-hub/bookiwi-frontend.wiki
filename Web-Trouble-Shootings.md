@@ -19,6 +19,7 @@
 - [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
 - [[Data Inconsistency Caused by Tanstack Router Caching | Data Inconsistency Caused by Tanstack Router Caching]]
 - [[Fixing React’s Re-render Failures Caused by Unchanging Selection References | Persistent Selection Object References]]
+- [[decodeURIComponent] | decodeURIComponent]
 
 - 
 
