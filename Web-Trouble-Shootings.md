@@ -8,7 +8,7 @@
 ### Optimizing
 - [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
 - [[Solving Overfetching in IndexedDB by Splitting Stores|Splitting IndexedDB Stores]]
-- [[Migrating from React Context to Jotai| Jotai]]
+- [[Migrating from React Context to Jotai | Jotai]]
 
 - 
 
@@ -19,7 +19,7 @@
 - [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
 - [[Data Inconsistency Caused by Tanstack Router Caching | Data Inconsistency Caused by Tanstack Router Caching]]
 - [[Fixing React’s Re-render Failures Caused by Unchanging Selection References | Persistent Selection Object References]]
-- [[decodeURIComponent] | decodeURIComponent]
+- [[decodeURIComponent | decodeURIComponent]]
 
 - 
 
