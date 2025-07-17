@@ -2,7 +2,7 @@
 - [[Resizable Split View|resizable]]
 - [[IndexedDB with a Singleton Manager Class | IndexedDB Singleton Manager Class]]
 - [[Floating Text Selection Menu by DOM Range and DOMRect | Text Selection Menu]]
-- [[Guest Mode | Guset Mode]]
+- [[Guest Mode: Try Without Logging In | Guset Mode]]
 
 - 
 
