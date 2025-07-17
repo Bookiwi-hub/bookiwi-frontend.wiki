@@ -60,4 +60,92 @@ Bookiwi는 로그인 한 후에만 이용할 수 있는 어플리케이션입니
  ✅ 게스트 모드는 키위를 만들거나 공유받을 수 없다.
 
 
+## 🔧 구현
+
+### UserManager
+```ts
+class UserManager {
+  private currentUser: User | null = null;
+
+  private readonly GUEST_SESSION_KEY = "bookiwi_guest_user";
+
+  loginAsGuestMode(user: User) {
+    sessionStorage.setItem(this.GUEST_SESSION_KEY, JSON.stringify(user));
+    this.currentUser = user;
+  }
+
+  private logoutAsGuestMode() {
+    sessionStorage.removeItem(this.GUEST_SESSION_KEY);
+    this.currentUser = null;
+  }
+
+  private getGuestFromSession(): User | null {
+    try {
+      const guestData = sessionStorage.getItem(this.GUEST_SESSION_KEY);
+      return guestData ? JSON.parse(guestData) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  async isLoggedIn() {
+    // 먼저 세션에서 게스트 정보 확인
+    const guestUser = this.getGuestFromSession();
+    if (guestUser) {
+      this.currentUser = guestUser;
+      return true;
+    }
+
+    // 게스트가 아니면 일반 사용자 인증 확인
+    try {
+      this.currentUser = await supabaseManager.auth.getUser();
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  get user() {
+    return this.currentUser;
+  }
+
+  get userId() {
+    return this.currentUser?.id;
+  }
+
+  get isGuest() {
+    return !!this.getGuestFromSession();
+  }
+
+  async logout() {
+    const guestUser = this.getGuestFromSession();
+    if (guestUser) {
+      this.logoutAsGuestMode();
+    } else {
+      await supabaseManager.auth.signOut();
+      this.currentUser = null;
+    }
+  }
+}
+```
+
+API
+
+```ts
+export const addHighlight = async (newHighlight: NewHighlight) => {
+  try {
+    if (userManager.isGuest) {
+      // indexedDB 저장
+      const result = await addGuestHighlight(newHighlight);
+      return result;
+    }
+    const result = await supabaseManager.reader.addHighlight(newHighlight);
+    return result;
+  } catch (error) {
+    toast.error("하이라이트 추가에 실패했습니다.");
+    return { id: null };
+  }
+};
+
+```
 
