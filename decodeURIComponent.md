@@ -1,4 +1,4 @@
-# 🚫 Supabase Storage 파일 삭제 실패: URL에서 잘못된 파일 경로 추출 문제 해결하기
+# Supabase Storage 파일 삭제 실패: URL에서 잘못된 파일 경로 추출 문제 해결하기
 
 **작성자: 채종민**
 
