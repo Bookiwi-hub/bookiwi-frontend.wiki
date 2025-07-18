@@ -1,43 +1,42 @@
-###  Feat
-- [[Resizable Split View|resizable]]
-- [[IndexedDB with a Singleton Manager Class | IndexedDB Singleton Manager Class]]
-- [[Floating Text Selection Menu by DOM Range and DOMRect | Text Selection Menu]]
-- [[Guest Mode: Try Without Logging In | Guset Mode]]
+## 📑💦 Tech Blog
 
-- 
+### ✨Feat
 
-### Optimizing
-- [[Optimizing a Slider with Throttling and Memoization|Throttling Memoization]]
-- [[Solving Overfetching in IndexedDB by Splitting Stores|Splitting IndexedDB Stores]]
-- [[Migrating from React Context to Jotai | Jotai]]
+- [Resizable Split View](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/resizable)
+- [DOM Range와 DOMRect를 이용한 텍스트 드래그 팝업 메뉴](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Text-Selection-Menu)
+- [게스트 모드: 로그인 없이 사용하기](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Guset-Mode)
+- [싱글톤 매니저 클래스를 사용한 IndexedDB](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/IndexedDB-Singleton-Manager-Class)
 
-- 
+### ❗ Error
 
-### Error & Bug
-- [[Not Found Errors on SPA Page Reload|Not Found Errors on SPA Page Reload]]
-- [[Settings reset Bug when moving to next section | Setting Reset Bug]]
-- [[Fixing Success Screen Appearing After Cancel Using AbortController | Fixing Success Screen Appearing After Cancel Using AbortController]]
-- [[Solving "Database Not Initialized" in IndexedDB with Promises | IndexedDB Not Initialized]]
-- [[Data Inconsistency Caused by Tanstack Router Caching | Data Inconsistency Caused by Tanstack Router Caching]]
-- [[Fixing React’s Re-render Failures Caused by Unchanging Selection References | Persistent Selection Object References]]
-- [[Storage File Deletion Failed: How to Fix Incorrect File Path Extraction from URL | decodeURIComponent]]
+- [SPA 새로고침 시 Not Found 에러](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Not-Found-Errors-on-SPA-Page-Reload)
+- [Selection 참조 불변으로 인한 React 리렌더링 에러](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Persistent-Selection-Object-References)
+- [다음 섹션 이동 시 설정 리셋 버그](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Setting-Reset-Bug)
+- [AbortController를 사용한 취소 후 성공 화면 나타나는 문제 수정](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Fixing-Success-Screen-Appearing-After-Cancel-Using-AbortController)
+- [Promise를 사용한 IndexedDB "Database Not Initialized" 문제 해결](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/IndexedDB-Not-Initialized)
+- [Tanstack Router 캐싱으로 인한 데이터 불일치](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Data-Inconsistency-Caused-by-Tanstack-Router-Caching)
+- [URL에서 잘못된 파일 경로 추출로 인한 decodeURIComponent 스토리지 파일 삭제 오류 수정](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/decodeURIComponent)
 
-- 
+### 🚀 Optimizing
 
-### Technique
-- [[Insert Separator between child components using React.Children and reduce method|children-reduce]]
-- [[Callback ref for DOM interaction instead of useRef & useEffect|Callback ref for DOM interaction instead of useRef & useEffect]]
-- [[ResizeObserver for Monitoring Resizable Containers| ResizeObserver for Monitoring Resizable Containers]]
-- [[useReducer instead of useState  for Complex State | useReducer instead of useState  for Complex State]]
-- [[Selection WEB API for Text Select | Selection WEB API]]
-- [[Detecting Text Select Direction with Range and Selection | Detecting Selection Direction]]
-- [[DOMRect for Element Positioning and Sizing | DOMRect]]
+- [React Context에서 Jotai로 마이그레이션](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Jotai)
+- [Throttling과 Memoization을 사용한 Slider 최적화](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Throttling-Memoization)
+- [Object Store 분할을 통한 IndexedDB 과도한 페치 문제 해결](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Splitting-IndexedDB-Stores)
 
-- 
+### 🛠 Technique
 
-### Setting
-- [[Husky in monorepo|husky-monorepo]]
-- [[cross-env|cross-env]]
-- [[generate js file during build Issue|noEmit]]
-- [[tsconfig in monorepo|tsconfig-monorepo]]
-- [[Internal Packages in Turborepo|internal-packages]]
+- [useRef & useEffect 대신 Callback ref](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Callback-ref-for-DOM-interaction-instead-of-useRef-%26-useEffect)
+- [크기 조절 가능한 컨테이너 모니터링을 위한 ResizeObserver](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/ResizeObserver-for-Monitoring-Resizable-Containers)
+- [React.Children과 reduce 메서드를 사용한 자식 컴포넌트 간 구분자 삽입](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/children-reduce)
+- [복잡한 상태를 위한 useReducer](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/useReducer-instead-of-useState--for-Complex-State)
+- [텍스트 선택을 위한 Selection WEB API](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Selection-WEB-API)
+- [Range와 Selection을 사용한 텍스트 선택 방향 감지](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Detecting-Selection-Direction)
+- [요소 위치 및 크기 설정을 위한 DOMRect](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/DOMRect)
+
+### ⚙️ Setup
+
+- [Husky lint-staged in monorepo](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/husky-monorepo)
+- [cross-env](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/cross-env)
+- [Generate js file during build Issue](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/noEmit)
+- [tsconfig in monorepo](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/tsconfig-monorepo)
+- [Build Internal Package in Turborepo](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/internal-packages)
