@@ -1,13 +1,13 @@
-## 📑💦 Tech Blog
+# 📑💦 Tech Blog
 
-### ✨Feat
+## ✨Feat
 
 - [Resizable Split View](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/resizable)
 - [DOM Range와 DOMRect를 이용한 텍스트 드래그 팝업 메뉴](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Text-Selection-Menu)
 - [게스트 모드: 로그인 없이 사용하기](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Guset-Mode)
 - [싱글톤 매니저 클래스를 사용한 IndexedDB](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/IndexedDB-Singleton-Manager-Class)
 
-### ❗ Error
+## ❗ Error
 
 - [SPA 새로고침 시 Not Found 에러](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Not-Found-Errors-on-SPA-Page-Reload)
 - [Selection 참조 불변으로 인한 React 리렌더링 에러](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Persistent-Selection-Object-References)
@@ -17,13 +17,13 @@
 - [Tanstack Router 캐싱으로 인한 데이터 불일치](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Data-Inconsistency-Caused-by-Tanstack-Router-Caching)
 - [URL에서 잘못된 파일 경로 추출로 인한 decodeURIComponent 스토리지 파일 삭제 오류 수정](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/decodeURIComponent)
 
-### 🚀 Optimizing
+## 🚀 Optimizing
 
 - [React Context에서 Jotai로 마이그레이션](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Jotai)
 - [Throttling과 Memoization을 사용한 Slider 최적화](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Throttling-Memoization)
 - [Object Store 분할을 통한 IndexedDB 과도한 페치 문제 해결](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Splitting-IndexedDB-Stores)
 
-### 🛠 Technique
+## 🛠 Technique
 
 - [useRef & useEffect 대신 Callback ref](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Callback-ref-for-DOM-interaction-instead-of-useRef-%26-useEffect)
 - [크기 조절 가능한 컨테이너 모니터링을 위한 ResizeObserver](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/ResizeObserver-for-Monitoring-Resizable-Containers)
