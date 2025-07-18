@@ -1,5 +1,3 @@
-# 📑💦 Tech Blog
-
 ## ✨Feat
 
 - [Resizable Split View](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/resizable)
