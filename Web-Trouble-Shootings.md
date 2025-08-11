@@ -4,6 +4,7 @@
 - [DOM Range와 DOMRect를 이용한 텍스트 드래그 팝업 메뉴](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Text-Selection-Menu)
 - [게스트 모드: 로그인 없이 사용하기](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Guset-Mode)
 - [모바일/태블릿 접근 제한](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/pointer-devices-only)
+- [AI Chat](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/AI-Chat)
 - [싱글톤 매니저 클래스를 사용한 IndexedDB](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/IndexedDB-Singleton-Manager-Class)
 
 ## ❗ Error
