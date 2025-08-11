@@ -57,6 +57,9 @@
 
 
 <img width="1291" height="1295" alt="image" src="https://github.com/user-attachments/assets/07d0e291-b54f-45d7-982b-25969a12c5b8" />
+<img width="1294" height="1360" alt="코멘트" src="https://github.com/user-attachments/assets/9e5d0b8b-9cd9-4472-b16a-8a772645a3b1" />
+
+
 
 
 
