@@ -60,6 +60,7 @@
 <img width="1294" height="1360" alt="코멘트" src="https://github.com/user-attachments/assets/9e5d0b8b-9cd9-4472-b16a-8a772645a3b1" />
 
 
+<img width="1294" height="1360" alt="AI 채팅" src="https://github.com/user-attachments/assets/16c8c4d2-24ed-43c7-9b3e-ec546865892a" />
 
 
 
