@@ -4,7 +4,7 @@
 
 ## ✨결과
 
-<img width="70%" height="70%" alt="AI 채팅" src="https://github.com/user-attachments/assets/16c8c4d2-24ed-43c7-9b3e-ec546865892a" />
+<img width="" height="" alt="AI 채팅" src="https://github.com/user-attachments/assets/16c8c4d2-24ed-43c7-9b3e-ec546865892a" />
 
 
 ## ⚠️문제
