@@ -5,6 +5,7 @@
 - [게스트 모드: 로그인 없이 사용하기](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Guset-Mode)
 - [모바일/태블릿 접근 제한](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/pointer-devices-only)
 - [AI Chat](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/AI-Chat)
+- [Sentry 에러 모니터링](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Sentry)
 - [싱글톤 매니저 클래스를 사용한 IndexedDB](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/IndexedDB-Singleton-Manager-Class)
 
 ## ❗ Error
