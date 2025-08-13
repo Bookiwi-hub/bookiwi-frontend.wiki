@@ -2,6 +2,8 @@
 
 작성자: 채종민
 
+연관 다음 아티클: [Selection 객체의 참조 불변으로 인한 리렌더링 에러](https://github.com/Bookiwi-hub/bookiwi-frontend/wiki/Persistent-Selection-Object-References)
+
 ## ✨결과
 
 ![text select menu](https://github.com/user-attachments/assets/e0529986-51e2-49c1-b7a7-a82682699055)
